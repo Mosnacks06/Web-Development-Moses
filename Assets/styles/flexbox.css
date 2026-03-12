@@ -23,3 +23,11 @@
 .flex{
     display: flex;
 }
+
+.sidebaer{
+    flex-grow: 1;
+}
+
+.mainContent{
+    flex-grow: 3;
+}
