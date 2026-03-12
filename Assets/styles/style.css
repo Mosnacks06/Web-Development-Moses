@@ -7,3 +7,14 @@ a{
 #homelink{
     font-weight: bold;
 }
+
+.paraBg{
+    background-color: brown;
+}
+.paraBorder{
+    border: 1px solid black;
+}
+
+.borderOveride {
+    border-color: blueviolet;
+}
